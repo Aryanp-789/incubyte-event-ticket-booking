@@ -1,0 +1,1 @@
+Add complete, unedited exports/copies of every AI conversation used for this assessment here. Keep original formats where possible (.md, .json, .jsonl, .txt). Do not submit summaries in place of complete histories. Redact secrets and personal information.
